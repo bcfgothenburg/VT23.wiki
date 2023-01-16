@@ -1,4 +1,4 @@
-### Course: VT22 Unix applied to genomic data (SC00036)
+### Course: VT23 Unix applied to genomic data (SC00036)
 <hr>
 
 
@@ -171,7 +171,7 @@ Have a look at the ``html`` report. Remember you can use ``firefox`` to open it.
 
 
 ***
-### Home: [Unix applied to genomic data](https://github.com/bcfgothenburg/VT22/wiki/Unix-applied-to-genomic-data) 
+### Home: [Unix applied to genomic data](https://github.com/bcfgothenburg/VT23/wiki/Unix-applied-to-genomic-data) 
 ***
 
 
