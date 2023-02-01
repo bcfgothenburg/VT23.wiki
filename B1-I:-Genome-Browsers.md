@@ -14,7 +14,7 @@ _Course: VT23 Bioinformatics 1 (SC00037)_
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/ncbi.jpg" width="20%">&nbsp;&nbsp;
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/ucsc.PNG" width="40%">
 <img src="https://github.com/bcfgothenburg/VT18/blob/master/ensembl.PNG" width="20%">
-<\p>
+
 <hr>
 
    
