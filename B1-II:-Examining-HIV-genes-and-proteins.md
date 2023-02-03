@@ -311,42 +311,37 @@ pos 67 and 70.
 
 Now let's identify the functional domains of the RT isolates, from which we just identified mutations that may give antibiotic resistance.
 
-Go to [Pfam](https://pfam.xfam.org/), a database that has a collection of protein families, each represented by multiple sequence alignments and hidden Markov models (HMMs). Analyze the ``sensitive strain`` for Pfam matches, running the tool with default parameters.
+Go to [InterPro](https://www.ebi.ac.uk/interpro/), a database that has a collection of protein families, using predictive models. Analyze the ``sensitive strain`` by pasting the sequence in the ``Search by sequence`` box and leaving all default values as they are.
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 <img src="SequenceAln/pfam_flag.png" width="100%">
 </details><br>-->
 
->Q10. Which domains did you find? What are their role?
+Click the ``Entries`` tab and select the ``Pfam`` database from the ``Select your database`` drop down menu:
+
+>Q10. How many Pfam domains did you find? What is their role?
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 <img src="SequenceAln/pfam_res.png" width="100%">
 
 ```
-RVT Connect, connection domain
 RVT 1, Reverse transcriptase (RNA-dependent DNA)
-RNase H, Digesting the RNA strand of an RNA/DNA hybrid
 RVT_thumb, Helix bundle
+RVT Connect, connection domain
+RNase H, Digesting the RNA strand of an RNA/DNA hybrid
 ```
 </details><br>-->
 
 Let's investigate the ``RVT_thumb`` domain:
 
 * Click on the Family ``RVT_thumb`` link
-* Go to the ``Alignments`` section 
-* Under ``Format an alignment``, select ``View``  
-* Click ``Generate``
+* Go to the ``Alignment`` section 
+* Under ``Available alignments``, select ``Seed``
+* Under ``Colors`` select ``conservation``  
 
-<!--<details>
-  <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-<img src="SequenceAln/pfam_alignment.png" width="80%">
-<hr>
-<img src="SequenceAln/pfam_sequences.png" width="80%">
-</details><br>-->
-
-The MSA displayed contains the sequences used to generate the HMM profile for this domain. 
+The **seed sequences** are selected sequences used to generate statistical models which in turn will be used to scan sequences for this domain. 
 
 
 >Q11. What organisms were included for this purpose?
@@ -376,7 +371,7 @@ like LND or QKL
 </details><br>-->
 
 
-Go back an click on ``HMM logo``.
+Go back an click on ``Signature``.
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -398,9 +393,9 @@ The most conserved logo looks like INW, LND and QKL also seems conserved.
 
 
 
-Now let’s look at the species distribution of ``RNase_H`` and ``RVT_connect``. Go back to the main results page. Select ``RNase_H`` and click on ``Species`` on the left menu. Do the same for ``RVT_connect``
+Now let’s look at the species distribution of ``RNase_H`` and ``RVT_connect``. Go back to the main results page. Select ``RNase_H`` and click on ``Taxonomy`` on the left menu. Do the same for ``RVT_connect``
 
->Q14. Are they distributed among the same species? Why?
+>Q14. Are they distributed among the same species? 
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -410,19 +405,14 @@ Now let’s look at the species distribution of ``RNase_H`` and ``RVT_connect``.
 They are not distributed among the same species. 
 
 RNAseH is distributed among Bacteria and Eukaryota 
-   and is there to digest the RNA strand.
 RVT_connect is distributed among viruses
-   unfortunately there is no info within PFAM
-   this domain facilitates the annealing of tRNA to HIV-1 genomic RNA
 ```
 
 </details><br>-->
 
 ## HIV-1 RT structure
 
-[This](https://www.youtube.com/watch?v=RO8MP3wMvqg) is an animation describing in a simple manner the life cycle of the HIV virus and explains how the virus may be battled through inhibition of critical mechanisms. And [this](https://www.youtube.com/watch?v=h7V1eVwxV_c) other video explains in more detail the mechanism of action for the Reverse Transcriptase (RT) inhibitors in HIV treatment.
-
-Now let's identify the key elements that are targeted to generate treatments for an HIV infection and understand how the HIV virus responds by creating resistance to these drugs.
+[This](https://www.youtube.com/watch?v=RO8MP3wMvqg) is an animation describing in a simple manner the life cycle of the HIV virus and explains how the virus may be battled through inhibition of critical mechanisms. Focusing on the Reverse Transcriptase (RT), let's identify the key elements that are targeted to generate treatments for an HIV infection and understand how the HIV virus responds by creating resistance to these drugs.
 
 [1RTD](https://www.ncbi.nlm.nih.gov/Structure/pdb/1RTD) is an X-ray crystallography **structure of HIV-1 RT in complex with DNA**. Open the link, this will take you to the Structure database at NCBI.  In the ``Molecular Graphic`` window, you will find a link to launch the ``full-featured 3D viewer``. Follow the link, you will see how the whole structure is displayed
 
