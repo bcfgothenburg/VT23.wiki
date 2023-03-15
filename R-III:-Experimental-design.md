@@ -204,7 +204,7 @@ the demo.
         have the cell proportions instead of counts. **_How would you do
         that?_**
 
-7.  Next, calculate the effect size using the function `ESw2()`, and use
+7.  Next, calculate the effect size using the function `ES.w2()`, and use
     this value as input for calculating the power for the chisquare
     test. Use significance level 0.05. **_How many degrees of freedom do we have in this case?_**
 
