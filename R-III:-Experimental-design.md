@@ -199,10 +199,9 @@ the demo.
     can do a Chisquare test testing for association between the
     variables `Exer` and `Sex`.
     1.  First calculate the cell counts of the different combinations of
-        these two variables using the function `table()`.
+        these two variables using the function `table()`. Save it as an object called `tab`
     2.  To calculate the effect size for this test you first need to
-        have the cell proportions instead of counts. **_How would you do
-        that?_**
+        have the cell proportions instead of counts. This is done by `tab/sum(tab)`
 
 7.  Next, calculate the effect size using the function `ES.w2()`, and use
     this value as input for calculating the power for the chisquare
