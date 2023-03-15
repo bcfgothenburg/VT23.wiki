@@ -205,7 +205,7 @@ the demo.
 
 7.  Next, calculate the effect size using the function `ES.w2()`, and use
     this value as input for calculating the power for the chisquare
-    test. Use significance level 0.05. **_How many degrees of freedom do we have in this case?_**
+    test. Use significance level 0.05. The degrees of freedom for the chi-square are calculated using the following formula: `df = (r-1)(c-1)` where r is the number of rows and c is the number of columns. **_How many degrees of freedom do we have in this case?_**
 
 8.  **_How many samples would you need for a 80 % power?_**
 
