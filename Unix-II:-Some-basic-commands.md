@@ -34,7 +34,7 @@ tar -xvzf day2.tar.gz -C Some_exercises_2
 
 >Q7. In how many lines does the word ``PASS`` (which means the variant passed a set quality filter) occur in the file **``S1.vcf``**?
 
->Q8. What files in your directory contains the position ``862389``? How do you write the command? 
+>Q8. What files in your directory contain the position ``862389``? How do you write the command? 
 
 ## cut
 
@@ -72,13 +72,13 @@ tar -xvzf day2.tar.gz -C Some_exercises_2
 
 ## A combination of commands and piping
 
->Q20. Examine again the file **``Homo_sapiens.chr10.gtf``**. How many different types of transcripts are there (field 2)? How many lines are annotated ``lincRNA``?
+>Q20. Examine again the file **``Homo_sapiens.chr10.gtf``**. How many different types of transcripts are there (field 2)? How many lines are annotated as ``lincRNA``?
 
 >Q21. What is the command to extract the accession codes _(like AY156735.1 in the line ">gi|24209941|gb|AY156735.1| HIV-1 clone P2.BCM.RT from USA reverse transcriptase (pol) gene, partial cds")_ from the file **``rt.fa``**?
 
 >Q22. Change all mutations in chrX and chrY in **``S1.vcf``** to chr23 and chr24, saving it to a new file, what command line did you use?
 
->Q23. Add a "#" to every empty line in **``rt.fa``**. How many did you added? 
+>Q23. Add a "#" to every empty line in **``rt.fa``**. How many did you add? 
 
 >Q24. Select all ``UTR`` regions from the ``ADK`` gene that are in **``Homo_sapiens.chr10.gtf``**. Modify the output so you only display the chromosome, start, end, gene_id and transcript_name. Append the output to the file you created under Q20
 
@@ -90,7 +90,7 @@ First we will practice awk using the GTF file **``Homo_sapiens.chr10.gtf``**. A 
 
 >Q26. How many protein coding genes are there on chromosome 10? How many are there on the first half of chromosome 10? Chromosome 10 is 133797422 nucleotides long. 
 
->Q27. PTEN is well known tumour supressor gene located on chromosome 10. How many exons of PTEN are larger than 100 base pairs? 
+>Q27. PTEN is a well known tumor suppressor gene located on chromosome 10. How many exons of PTEN are larger than 100 base pairs? 
 
 >Q28. How many exons does PTEN have that belong to transcript id ENST00000371953?
 
@@ -104,7 +104,7 @@ For the following exercises you will be using **``organisms_mtx.tsv``**. Inspect
 
 >Q32. Display the name of the organism and samples G_261 and S118.  _NOTE: the names of the organisms are separated by spaces, so don't forget to specify the input separator as TAB, otherwise awk will also take the spaces as separators and the columns will be shifted._
 
->Q33. From the previous output, calculate the ratio between these 2 samples. First add "1" to each column, so when calculating ratios we don't have a problem when dividing by zero (this is the pseudocount method). Divide these values and displaying it as a fourth column. Separate each column by a tab and save the result to a file.
+>Q33. From the previous output, calculate the ratio between these 2 samples. First add "1" to each column, so when calculating ratios we don't have a problem when dividing by zero (this is the pseudocount method). Divide these values and display it as a fourth column. Separate each column by a tab and save the result to a file.
 
 Using the file you just created answer the following:
 
@@ -112,7 +112,7 @@ Using the file you just created answer the following:
 
 >Q35. How many organisms have a ratio of 30 or more?
 
->Q36. How many Lactobacillus have a ration of 0,5 or less?
+>Q36. How many Lactobacillus have a ratio of 0,5 or less?
 
 
 
